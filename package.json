@@ -1,0 +1,41 @@
+{
+  "name": "ts-circuit-breaker",
+  "version": "1.0.0",
+  "description": "TypeScript circuit breaker with typed states, configurable thresholds, half-open probing, and event hooks. Resilience pattern for distributed systems.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "circuit-breaker",
+    "resilience",
+    "typescript",
+    "fault-tolerance",
+    "distributed-systems",
+    "half-open",
+    "retry"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ava-avant-iconic/ts-circuit-breaker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ava-avant-iconic/ts-circuit-breaker/issues"
+  },
+  "homepage": "https://github.com/ava-avant-iconic/ts-circuit-breaker#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
